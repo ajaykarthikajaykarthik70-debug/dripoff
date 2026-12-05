@@ -1,0 +1,6 @@
+{
+  "name": "THE DRIP OFF",
+  "description": "Minimal, cinematic luxury streetwear fashion house. Discover architectural silhouettes, heavyweight tailoring, and monochrome drops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
